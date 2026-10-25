@@ -75,7 +75,7 @@ Durante el desarrollo de la kata se utilizaron los siguientes atajos de IntelliJ
 
 ## Vídeo explicativo
  
-- **Enlace en YouTube:** (poner video)
-- **Enlace en Drive:** (poner video)
+- **Enlace en YouTube:** [https://youtu.be/hBOb1vX-ogk ](https://youtu.be/hBOb1vX-ogk?si=xm_JfCWMS7SSoNan) 
+- **Enlace en Drive:** https://drive.google.com/file/d/1FLfc1cmmKC0pNkoZZ9CYxUm-ZqTSuB3z/view?usp=sharing
 
  
