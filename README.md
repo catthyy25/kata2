@@ -50,16 +50,13 @@ Para comprobar que el proyecto compila y funciona fuera de la carpeta original:
 3. Pegar la URL del repositorio de GitHub creado para esta entrega y cambiar la carpeta destino.
 4. Una vez clonado, ejecutar `Main` con **Run** y comprobar que compila sin errores y produce el mismo resultado que la versión original.
 
-## Evidencias de verificación y pruebas
+## Evidencias de verificación
  
 - Se comprobó que el proyecto compila correctamente con Maven sin errores.
 - Se ejecutó la clase `Main` desde IntelliJ (Run) verificando que el programa produce la salida esperada.
 - Se clonó el repositorio en una carpeta distinta a la original y se repitió la compilación y ejecución, confirmando que el resultado es idéntico.
 - Se revisó el historial de commits en GitHub para confirmar que todas las ramas (`master`, `develop`) están correctamente subidas al remoto.
 - Se utilizó el **debugger** de IntelliJ, colocando breakpoints en puntos clave del código (constructor y método que calcula la edad de la persona), para seguir paso a paso la ejecución del programa y verificar el flujo del IDE y el comportamiento correcto de la clase `Person`.
-
-A continuación se muestra la consola tras ejecutar `Main`, confirmando que el programa finaliza correctamente (exit code 0) y que el texto aparece en diferentes formatos, como se esperaba y los mensajes del nombre y el género de los empleados del archivo TSV:
-(poner captura)
 
 ## Atajos de teclado utilizados
 
