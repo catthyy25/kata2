@@ -1,3 +1,5 @@
+# Kata 2
+
 # Objetivo de la entrega
 El objetivo de esta entrega es practicar los conceptos de entrada, salida y carga de datos en Java mediante Maven, aprendiendo a separar la lógica del programa de los orígenes de datos 
 (como ficheros o URLs mediante InputStream) y de los destinos de salida (como la consola o ficheros mediante OutputStream), transformando líneas de texto en entidades de dominio de forma estructurada y controlada.   
